@@ -5,7 +5,7 @@ XRPL Lending Network has operated a validator on XRP Ledger Mainnet since August
 **Domain** · [xrpl-lending.network](https://xrpl-lending.network)  
 **Validator master public key** · `nHBbb5bAsVZYvHN36BGGF7bntYNJ2E2pDw4evUS23u1n6SzgHsJt`  
 **Public records** · [Validator and amendment positions](https://xrpscan.com/validator/nHBbb5bAsVZYvHN36BGGF7bntYNJ2E2pDw4evUS23u1n6SzgHsJt) · [Node operations](https://xrpl-lending.network/docs/for-developers/node-operations)  
-**Contact** · [info@xrpl-lending.network](mailto:info@xrpl-lending.network)
+**Contact** · [dev@xrpl-lending.network](mailto:dev@xrpl-lending.network)
 
 ## Voting policy
 
